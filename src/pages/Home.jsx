@@ -7,6 +7,7 @@ import {
 } from "@/components/brand/ui";
 import ChooseNextStep from "@/components/brand/ChooseNextStep";
 import RebirthHero from "@/components/home/RebirthHero";
+import DiagnosticConsoleSection from "@/components/home/DiagnosticConsoleSection";
 import CaseStudiesShowcase from "@/components/home/CaseStudiesShowcase";
 import LeakDiagnosisSection from "@/components/home/LeakDiagnosisSection";
 import { LAYERS, VALUE_CHAIN, PROCESS } from "@/data/guide";
@@ -170,6 +171,9 @@ export default function Home() {
       {/* ============================================================ HERO */}
       <RebirthHero />
 
+      {/* ============================================== DIAGNOSTIC CONSOLE */}
+      <DiagnosticConsoleSection />
+
       {/* ==================================================== CASE STUDIES */}
       <CaseStudiesShowcase />
 
@@ -192,7 +196,7 @@ export default function Home() {
             }
             sub="Your website sits inside a larger commercial chain. A failure anywhere in that chain creates a leak — and leaks compound quietly."
           />
-          <div className="rb-belief-grid mt-12">
+          <div className="rb-belief-grid mt-9">
             {VALUE_CHAIN.map((item, index) => {
               const tone = BELIEF_TONES[index % BELIEF_TONES.length];
               return (

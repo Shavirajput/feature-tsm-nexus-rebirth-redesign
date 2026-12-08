@@ -2089,12 +2089,12 @@ html.no-js [data-reveal] {
 .rb-h2 {
     margin: 0;
     font-family: var(--rb-f-display);
-    font-size: clamp(2rem, 6vw, 5rem);
-    font-weight: 900;
-    font-stretch: 112%;
+    font-size: clamp(1.85rem, 3.6vw, 3.35rem);
+    font-weight: 800;
+    font-stretch: 104%;
     text-transform: uppercase;
-    letter-spacing: -0.02em;
-    line-height: 0.9;
+    letter-spacing: -0.025em;
+    line-height: 0.98;
     color: var(--rb-fg);
     text-wrap: balance;
 }
@@ -2209,7 +2209,7 @@ html.no-js [data-reveal] {
 
 .rb-tele {
     position: absolute;
-    top: calc(var(--nav-h) + 18px);
+    top: calc(var(--nav-h) + 38px);
     right: max(20px, env(safe-area-inset-right, 0px));
     left: max(20px, env(safe-area-inset-left, 0px));
     z-index: 3;
@@ -2233,9 +2233,9 @@ html.no-js [data-reveal] {
 
 .rb-hls {
     position: relative;
-    width: min(56%, 760px);
-    height: calc(2 * 0.9 * clamp(2.1rem, 5vw, 5.8rem) + 12px);
-    margin-bottom: 34px;
+    width: min(56%, 720px);
+    height: calc(2 * 0.94 * clamp(2rem, 4.4vw, 4.65rem) + 12px);
+    margin-bottom: 32px;
 }
 
 .rb-hl {
@@ -2245,11 +2245,11 @@ html.no-js [data-reveal] {
     margin: 0;
     padding-bottom: 4px;
     font-family: var(--rb-f-display);
-    font-size: clamp(2.1rem, 5vw, 5.8rem);
-    font-weight: 900;
-    font-stretch: 112%;
-    line-height: 0.9;
-    letter-spacing: -0.02em;
+    font-size: clamp(2rem, 4.4vw, 4.65rem);
+    font-weight: 800;
+    font-stretch: 106%;
+    line-height: 0.94;
+    letter-spacing: -0.022em;
     text-transform: uppercase;
     white-space: nowrap;
     color: var(--rb-fg);
@@ -2312,9 +2312,9 @@ html.no-js [data-reveal] {
 .rb-hero-act p {
     margin: 0;
     color: #c9ccda;
-    font-family: var(--rb-f-display);
-    font-size: 1rem;
-    line-height: 1.55;
+    font-family: var(--font-body);
+    font-size: 0.975rem;
+    line-height: 1.6;
 }
 
 .rb-hero-actions {
@@ -2367,7 +2367,7 @@ html.no-js [data-reveal] {
     }
 
     .rb-tele {
-        top: calc(var(--nav-h) + 12px);
+        top: calc(var(--nav-h) + 28px);
     }
 
     .rb-tele-right {
@@ -2379,13 +2379,13 @@ html.no-js [data-reveal] {
     }
 
     .rb-hls {
-        height: calc(2 * 0.92 * clamp(1.85rem, 8.6vw, 3.2rem) + 10px);
+        height: calc(2 * 0.96 * clamp(1.75rem, 7.6vw, 2.85rem) + 10px);
         margin-bottom: 22px;
     }
 
     .rb-hl {
-        font-size: clamp(1.85rem, 8.6vw, 3.2rem);
-        line-height: 0.92;
+        font-size: clamp(1.75rem, 7.6vw, 2.85rem);
+        line-height: 0.96;
     }
 
     .rb-hero-foot {
@@ -2395,7 +2395,21 @@ html.no-js [data-reveal] {
     }
 
     .rb-hero-act p {
-        font-size: 0.94rem;
+        font-size: 0.9375rem;
+    }
+}
+
+/* ---------- DIAGNOSTIC CONSOLE BAND (BELOW HERO, ABOVE LOGOS) ---------- */
+.rb-console-band {
+    position: relative;
+    background: var(--rb-bg);
+    border-top: 1px solid var(--rb-line);
+    padding-block: 56px 64px;
+}
+
+@media (max-width: 767px) {
+    .rb-console-band {
+        padding-block: 40px 48px;
     }
 }
 
@@ -2405,15 +2419,15 @@ html.no-js [data-reveal] {
     background: var(--rb-bg);
     color: var(--rb-fg);
     border-top: 1px solid var(--rb-line);
-    padding-block: 108px;
+    padding-block: 96px;
 }
 
 .rb-s-head {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 400px);
-    gap: 24px 36px;
+    gap: 20px 36px;
     align-items: end;
-    margin-bottom: 56px;
+    margin-bottom: 48px;
 }
 
 .rb-s-head > .rb-mono {
@@ -2423,9 +2437,9 @@ html.no-js [data-reveal] {
 .rb-s-head .rb-side {
     margin: 0;
     color: var(--rb-dim);
-    font-family: var(--rb-f-display);
-    font-size: 1.02rem;
-    line-height: 1.6;
+    font-family: var(--font-body);
+    font-size: 0.975rem;
+    line-height: 1.62;
 }
 
 .rb-logo-showcase {
@@ -2530,14 +2544,10 @@ html.no-js [data-reveal] {
         transform 0.45s var(--rb-ease);
 }
 
-.rb-logo-tile-dark img {
-    filter: grayscale(1) brightness(0.84) contrast(1.06);
-    opacity: 0.78;
-}
-
+.rb-logo-tile-dark img,
 .rb-logo-tile-light img {
-    filter: grayscale(1) invert(1) brightness(0.84) contrast(1.08);
-    opacity: 0.78;
+    filter: none;
+    opacity: 1;
 }
 
 .rb-logo-tile:hover,
@@ -2554,15 +2564,10 @@ html.no-js [data-reveal] {
 }
 
 .rb-logo-tile-dark:hover img,
-.rb-logo-tile-dark:focus-visible img {
-    filter: grayscale(0) brightness(1) contrast(1);
-    opacity: 1;
-    transform: scale(1.02);
-}
-
+.rb-logo-tile-dark:focus-visible img,
 .rb-logo-tile-light:hover img,
 .rb-logo-tile-light:focus-visible img {
-    filter: grayscale(0) invert(0) brightness(0.96) contrast(1);
+    filter: none;
     opacity: 1;
     transform: scale(1.02);
 }
@@ -2626,13 +2631,45 @@ html.no-js [data-reveal] {
 .rb-belief-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.875rem;
+    gap: 0.75rem;
+}
+
+.rb-belief-grid .leak-card {
+    min-height: 0;
+    padding: 16px 18px;
+    border-radius: 14px;
+}
+
+.rb-belief-grid .leak-card h3 {
+    margin: 8px 0 0;
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+}
+
+.rb-belief-grid .leak-card p {
+    margin: 6px 0 0;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    line-height: 1.55;
 }
 
 @media (max-width: 767px) {
     .rb-belief-grid {
         grid-template-columns: 1fr;
-        gap: 0.75rem;
+        gap: 0.625rem;
+    }
+
+    .rb-belief-grid .leak-card {
+        min-height: 0;
+        padding: 14px 16px;
+        border-radius: 12px;
+    }
+
+    .rb-belief-grid .leak-card h3 {
+        font-size: 1rem;
     }
 }
 
@@ -2696,7 +2733,8 @@ html.no-js [data-reveal] {
 }
 
 .rb-leak-dash {
-    width: 24px;
+    width: 100%;
+    max-width: 24px;
     height: 1px;
     align-self: center;
     background: currentColor;
@@ -2718,8 +2756,8 @@ html.no-js [data-reveal] {
 
 .rb-leak-number {
     font-family: var(--rb-f-mono);
-    font-size: clamp(1.4rem, 4.2vw, 31.4px);
-    font-weight: 900;
+    font-size: clamp(1.15rem, 2.2vw, 1.65rem);
+    font-weight: 700;
     letter-spacing: -0.02em;
     font-variant-numeric: tabular-nums;
 }
@@ -2727,9 +2765,9 @@ html.no-js [data-reveal] {
 .rb-leak-name {
     display: block;
     font-family: var(--rb-f-display);
-    font-size: clamp(1.35rem, 3.6vw, 31.4px);
-    font-weight: 900;
-    font-stretch: 105%;
+    font-size: clamp(1.2rem, 2.4vw, 1.8rem);
+    font-weight: 800;
+    font-stretch: 102%;
     letter-spacing: -0.02em;
     transform: translate3d(var(--title-shift, 0vw), 0, 0);
     will-change: transform;
@@ -2771,11 +2809,11 @@ html.no-js [data-reveal] {
 
 .rb-leak-desc {
     max-width: 34ch;
-    margin: 28px 0 0;
+    margin: 24px 0 0;
     color: var(--rb-fg);
-    font-family: var(--rb-f-display);
-    font-size: clamp(1.05rem, 1.5vw, 1.3rem);
-    line-height: 1.5;
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.35vw, 1.1875rem);
+    line-height: 1.58;
     transition:
         opacity 0.22s var(--rb-ease),
         transform 0.22s var(--rb-ease);

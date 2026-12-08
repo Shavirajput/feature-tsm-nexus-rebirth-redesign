@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.ba152201.css",
-    "main.js": "/static/js/main.47ae9a70.js",
+    "main.css": "/static/css/main.74be7f2f.css",
+    "main.js": "/static/js/main.b26ce309.js",
     "static/media/doctor-glitch.otf": "/static/media/doctor-glitch.dba195ec081494ebf1e4.otf",
     "static/media/erf-neot.black.ttf": "/static/media/erf-neot.black.f12447d0214751c3423b.ttf",
     "static/media/Moglan_DEMO.ttf": "/static/media/Moglan_DEMO.9b83dd5fa6d4365aeb84.ttf",
     "index.html": "/index.html",
-    "main.ba152201.css.map": "/static/css/main.ba152201.css.map",
-    "main.47ae9a70.js.map": "/static/js/main.47ae9a70.js.map"
+    "main.74be7f2f.css.map": "/static/css/main.74be7f2f.css.map",
+    "main.b26ce309.js.map": "/static/js/main.b26ce309.js.map"
   },
   "entrypoints": [
-    "static/css/main.ba152201.css",
-    "static/js/main.47ae9a70.js"
+    "static/css/main.74be7f2f.css",
+    "static/js/main.b26ce309.js"
   ]
 }
